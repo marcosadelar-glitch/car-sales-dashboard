@@ -11,6 +11,8 @@ Aplicativo web que permite explorar uma base de **51.525 anúncios de carros usa
 - **Histograma da quilometragem (em milhas):** mostra como os carros anunciados se distribuem pelo uso.
 - **Gráfico de dispersão preço × quilometragem:** mostra a relação entre o uso do carro e o preço, com as cores indicando o estado de conservação.
 - **Caixas de seleção** para exibir ou esconder cada gráfico.
+- **Filtros na barra lateral:** escolha um ou mais fabricantes e, se quiser, remova os preços e as quilometragens extremos (acima do percentil 99).
+- **Indicadores no topo:** quantidade de anúncios selecionados, preço mediano e quilometragem mediana, que mudam conforme os filtros.
 
 ## Estrutura do projeto
 
